@@ -1,0 +1,50 @@
+.confidence-interval-container {
+    margin-bottom: 20px;
+    text-align: center;
+    color: rgba(0, 0, 0, 0.7);
+    /* Dark grey text */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+ }
+ 
+ .confidence-interval-container:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 30px rgba(0, 0, 0, 0.15);
+ }
+ 
+ .confidence-interval-container label {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+ }
+ 
+ .confidence-interval-container input[type="range"] {
+    width: 300px;
+    background-color: rgba(0, 0, 0, 0.5);
+    /* Dark grey text */
+    border: none;
+    border-radius: 5px;
+    appearance: none;
+    cursor: pointer;
+    margin: 0 10px;
+ }
+ 
+ .confidence-interval-container input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    background: rgba(0, 0, 0, 0.7);
+    /* Dark grey thumb */
+    cursor: pointer;
+ }
+ 
+ .confidence-interval-container input[type="range"]::-moz-range-thumb {
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    background: rgba(0, 0, 0, 0.7);
+    /* Dark grey thumb */
+    cursor: pointer;
+ }
+  

@@ -1,0 +1,89 @@
+/* LoginRegister.css */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&display=swap');
+
+body {
+   font-family: 'Roboto', sans-serif;
+   background: url('https://example.com/your-cool-background.jpg') no-repeat center center fixed;
+   background-size: cover;
+   margin: 0;
+   padding: 0;
+   color: white;
+}
+
+.login-register-container {
+   background-color: rgba(255, 255, 255, 0.9);
+   /* Light background */
+   padding: 20px;
+   border-radius: 8px;
+   margin: 40px auto;
+   width: 90%;
+   max-width: 400px;
+   text-align: center;
+   box-shadow: 0 6px 30px rgba(0, 0, 0, 0.15);
+   transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.login-register-container:hover {
+   transform: translateY(-5px);
+}
+
+.login-register-container h2 {
+   margin-bottom: 20px;
+   font-weight: 500;
+   color: rgba(0, 0, 0, 0.7);
+   /* Dark grey text */
+}
+
+.login-register-container form {
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+}
+
+.login-register-container label {
+   margin-bottom: 15px;
+   width: 100%;
+   text-align: left;
+   color: rgba(0, 0, 0, 0.7);
+   /* Dark grey text */
+   font-weight: 500;
+}
+
+.login-register-container input {
+   padding: 12px;
+   border: 1px solid #ccc;
+   border-radius: 5px;
+   background-color: rgba(255, 255, 255, 0.9);
+   /* Slightly transparent background */
+   width: 100%;
+   max-width: 320px;
+   /* Consistent width */
+   margin-top: 5px;
+   transition: border-color 0.3s ease;
+}
+
+.login-register-container button {
+   padding: 12px 20px;
+   border: none;
+   border-radius: 5px;
+   background-color: rgba(0, 0, 0, 0.9);
+   color: white;
+   cursor: pointer;
+   transition: background-color 0.3s ease, transform 0.3s ease;
+   margin-top: 15px;
+   width: 100%;
+   max-width: 320px;
+   /* Consistent width */
+}
+
+.login-register-container button:hover {
+   background-color: rgba(0, 0, 0, 1);
+   transform: translateY(-3px);
+}
+
+.login-register-container input:focus,
+.login-register-container button:focus {
+   outline: none;
+   border-color: rgba(0, 0, 0, 0.9);
+}
+
